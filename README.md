@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/Anakinno/PlutoOps/releases/download/v3.1.1-beta/PlutoOps-3.1.1-Alpha-Setup.zip">Download PlutoOps 3.1.1 Alpha (Windows x64)</a></strong><br>
+  <strong><a href="https://github.com/Anakinno/PlutoOps/releases/download/v3.1.2-beta/PlutoOps.exe">Download PlutoOps 3.1.2 Alpha (Windows x64)</a></strong><br>
   <a href="https://github.com/Anakinno/PlutoOps/releases">All releases and future downloads</a><br>
   No GitHub account, invitation or GitHub CLI required.
 </p>
@@ -19,13 +19,14 @@
 
 ## Get started
 
-1. Download the Setup ZIP using the link above.
-2. Extract **all** files into a new, permanent local folder of your choice. Do not extract over an existing installation or your game journals.
-3. Run `Setup PlutoOps.cmd`. If prompted, install the official Microsoft Visual C++ x64 runtime, then run setup again.
-4. Confirm your Elite Dangerous commander. If your commander cannot be identified, enter the game world and retry.
-5. Open **PlutoOps.exe** or use the desktop shortcut created by setup.
+1. Download **PlutoOps.exe** using the link above and open it.
+2. Choose your installation folder in the graphical setup screen.
+3. Confirm the detected Elite Dangerous commander and select **Install & open**. If your commander cannot be identified, enter the game world and retry.
+4. Use the PlutoOps desktop shortcut or the installed PlutoOps.exe from then on.
 
-Requires Windows 10 or 11 (64-bit). Setup verifies the signed application. Do not bypass Windows security warnings.
+No ZIP extraction, batch file, GitHub account or GitHub CLI is needed.
+
+Requires Windows 10 or 11 (64-bit) and the Microsoft Visual C++ x64 runtime. If the application cannot start because the runtime is missing, install the [official Microsoft redistributable](https://aka.ms/vc14/vc_redist.x64.exe), then reopen PlutoOps. Setup verifies the signed application. Do not bypass Windows security warnings.
 
 ## What is included?
 
@@ -37,15 +38,15 @@ This is an experimental **restricted alpha**: live Spansh, EDSM, Frontier and di
 
 ## Updates and recovery
 
-PlutoOps checks for signed releases and offers **Install & restart** when an update is available. You do not need to download a new setup ZIP each time.
+PlutoOps checks for signed releases and offers **Install & restart** when an update is available. You do not need to download a new installer each time.
 
-If the executable is missing or damaged, close PlutoOps and run `Repair PlutoOps.cmd` from your installation folder. Keep the recovery helper, public trust configuration and local receipts.
+If the executable is missing or damaged, close PlutoOps and run `Repair PlutoOps.exe` from your installation folder. Keep the recovery helper, public trust configuration and local receipts.
 
 ## Privacy and support
 
 Game journals and workspace data are stored locally. Optional same-commander encrypted folder synchronization requires explicit pairing and is off by default. GitHub is used for software delivery, not commander records. Do not post personal journals, identifiers, credentials or pairing information publicly.
 
-For testing feedback, contact the maintainer privately with redacted diagnostics. See the package README and third-party notices for additional details.
+For testing feedback, contact the maintainer privately with redacted diagnostics. See the in-app third-party notices for additional details.
 
 PlutoOps is unofficial and is not affiliated with or endorsed by Frontier Developments.
 
