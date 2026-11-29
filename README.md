@@ -2,12 +2,15 @@
 
 An unofficial Elite Dangerous companion. Public alpha.
 
-**[Download PlutoOps 3.1.2](https://github.com/Anakinno/PlutoOps/releases/download/v3.1.2-beta/PlutoOps.exe)** | [All releases](https://github.com/Anakinno/PlutoOps/releases)
+**[Download PlutoOps 3.1.3](https://github.com/Anakinno/PlutoOps/releases/download/v3.1.3-beta/PlutoOps.zip)** | [All releases](https://github.com/Anakinno/PlutoOps/releases)
 
 ## Installation
 
-1. Open PlutoOps.exe.
-2. Choose an installation folder and select **Install & open**.
+1. Extract PlutoOps.zip.
+2. Open **Install PlutoOps.exe** inside the PlutoOps folder.
+3. Choose an installation folder and select **Install & open**.
+
+To remove the application while keeping saved data, run **Uninstall PlutoOps.exe**.
 
 Requires Windows 10/11 (64-bit) and the [Microsoft Visual C++ x64 runtime](https://aka.ms/vc14/vc_redist.x64.exe).
 
