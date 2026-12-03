@@ -2,7 +2,7 @@
 
 An unofficial Elite Dangerous companion. Public alpha.
 
-**[Download PlutoOps 3.4.2](https://github.com/Anakinno/PlutoOps/releases/download/v3.4.2-beta/PlutoOps.zip)** | [All releases](https://github.com/Anakinno/PlutoOps/releases)
+**[Download PlutoOps 3.4.3](https://github.com/Anakinno/PlutoOps/releases/download/v3.4.3-beta/PlutoOps.zip)** | [All releases](https://github.com/Anakinno/PlutoOps/releases)
 
 ## Installation
 
