@@ -2,7 +2,7 @@
 
 An unofficial Elite Dangerous companion. Public alpha.
 
-**[Download PlutoOps 3.4.1](https://github.com/Anakinno/PlutoOps/releases/download/v3.4.1-beta/PlutoOps.zip)** | [All releases](https://github.com/Anakinno/PlutoOps/releases)
+**[Download PlutoOps 3.4.2](https://github.com/Anakinno/PlutoOps/releases/download/v3.4.2-beta/PlutoOps.zip)** | [All releases](https://github.com/Anakinno/PlutoOps/releases)
 
 ## Installation
 
@@ -14,4 +14,4 @@ To remove the application while keeping saved data, run **Uninstall PlutoOps.exe
 
 Requires Windows 10/11 (64-bit) and the [Microsoft Visual C++ x64 runtime](https://aka.ms/vc14/vc_redist.x64.exe).
 
-Updates are available directly inside PlutoOps. This is an experimental alpha; Engineering recipes and upgrade planning work offline without reference imports. Market and Powerplay searches use community reports on request. Frontier account integration is not available in this public build. Optional farming-trip and survey reference data are not bundled.
+Updates are available directly inside PlutoOps. This is an experimental alpha; Engineering recipes, upgrade planning and material farming work offline without reference imports. Market and Powerplay searches use community reports on request. Frontier account integration is not available in this public build. Separate optional expedition reference datasets and survey data are not bundled. Farming guidance and carrier estimates are not live guarantees.
